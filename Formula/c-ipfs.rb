@@ -1,7 +1,7 @@
 class CIpfs < Formula
   desc "C (GNU99) implementation of the IPFS node stack (Kubo-conformant)"
   homepage "https://github.com/RandyMcMillan/c-ipfs"
-  version "0.3.4"
+  version "0.3.6"
   license "MIT"
 
   # Binary formula: the release tarballs are Developer-ID signed + notarized
@@ -11,19 +11,19 @@ class CIpfs < Formula
   # libresolv, libc++).
   on_macos do
     on_arm do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.4/c-ipfs_0.3.4_darwin_arm64.tar.gz"
-      sha256 "b71d73829fa9da3d36d742bb6a74905bc6ed3f8ed796ae017e63a6c04da3359f"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.6/c-ipfs_0.3.6_darwin_arm64.tar.gz"
+      sha256 "ce30a2e4b0f554dcaa14f499b95c9c089d9bc5d407716d7b3a5162c1e9bfddd7"
     end
     on_intel do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.4/c-ipfs_0.3.4_darwin_amd64.tar.gz"
-      sha256 "1ff7a4944f2fb09a3557903a2a20d4cdc5ba17328702c5ba4b282c43a929ee49"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.6/c-ipfs_0.3.6_darwin_amd64.tar.gz"
+      sha256 "814764679fe654bff2f82b7d2d9d074232817707c2c31acb5b319c6e2cb6207a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.4/c-ipfs_0.3.4_linux_amd64.tar.gz"
-      sha256 "ea55abe4370632ba16b79c704f53f0c73c0d355f0007a43dd42adb7bb7bdd32c"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.3.6/c-ipfs_0.3.6_linux_amd64.tar.gz"
+      sha256 "8f256426b477963ed66e106903a5e5354813cb3d7661e0cf762e2c76923bc0cb"
     end
     depends_on "curl"
   end
