@@ -1,7 +1,7 @@
 class CIpfs < Formula
   desc "C (GNU99) implementation of the IPFS node stack (Kubo-conformant)"
   homepage "https://github.com/RandyMcMillan/c-ipfs"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   # Binary formula: the release tarballs are Developer-ID signed + notarized
@@ -11,19 +11,19 @@ class CIpfs < Formula
   # libresolv, libc++).
   on_macos do
     on_arm do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.1/c-ipfs_0.4.1_darwin_arm64.tar.gz"
-      sha256 "a12187929ce6cdffd46ab952d2698857a20a5199ed72ffd3af3e8c9456108752"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.2/c-ipfs_0.4.2_darwin_arm64.tar.gz"
+      sha256 "5a54218742ce783ae41533b85bf902d35d92e213d559c5006d3ace5829c66a9d"
     end
     on_intel do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.1/c-ipfs_0.4.1_darwin_amd64.tar.gz"
-      sha256 "9c968e843f920b2f5b6c5bf3e10a2a676a66fc732fcb73ad88d3102bfec395d0"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.2/c-ipfs_0.4.2_darwin_amd64.tar.gz"
+      sha256 "4267255e5aab677627da9798e45998dd89d9a83446566614997b0f86838f2e7c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.1/c-ipfs_0.4.1_linux_amd64.tar.gz"
-      sha256 "5801317b82da57dc6d14271d9ecc04c7a744e65de3ea3e84f889b16c73fb70c5"
+      url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.2/c-ipfs_0.4.2_linux_amd64.tar.gz"
+      sha256 "9a444a608ff885f3445c661b8a4888bbb987bdb46221cf0aaaf2568a387e97d7"
     end
     depends_on "curl"
   end
@@ -36,6 +36,12 @@ class CIpfs < Formula
     bin.install "bin/cipfs"
     bin.install "bin/cipfswatch"
     bin.install "bin/cgnostr"
+    # git remote helpers: ipfs:// (fetch) + ipns:// (fetch/push); the -rs
+    # pair is the rust-dogfood variant (same protocol, in-process cipfs crate)
+    bin.install "bin/git-remote-ipfs"
+    bin.install "bin/git-remote-ipns"
+    bin.install "bin/git-remote-ipfs-rs"
+    bin.install "bin/git-remote-ipns-rs"
     doc.install Dir["LICENSE", "README.md"]
   end
 
