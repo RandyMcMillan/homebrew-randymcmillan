@@ -12,18 +12,18 @@ class CIpfs < Formula
   on_macos do
     on_arm do
       url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.7/c-ipfs_0.4.7_darwin_arm64.tar.gz"
-      sha256 "8efb8cc130440293e7aabb5c1666ad5e994724fc8dbcb6182b28da60a3dc53fa"
+      sha256 "8461fe38a576090f8016300deade1bb3db9683f21f048f7345eb6e54ebe5e005"
     end
     on_intel do
       url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.7/c-ipfs_0.4.7_darwin_amd64.tar.gz"
-      sha256 "8560a523026456e2713677636a48e33d791da6d5b81f82cf085761bbc9e13368"
+      sha256 "df858933b89b295dc14e3dd3420678a04618c0a0519a19f1abe9a043fc3a73ea"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/RandyMcMillan/c-ipfs/releases/download/v0.4.7/c-ipfs_0.4.7_linux_amd64.tar.gz"
-      sha256 "b07a53ac59963b965f775c5021d89590f22dab46484cdbda5d64c0265bf8c69f"
+      sha256 "0625958b1e4b25d410b68486ff9db89ae1680ee2e98a1bf2ed761532966a9695"
     end
     depends_on "curl"
   end
